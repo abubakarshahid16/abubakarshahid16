@@ -1,17 +1,17 @@
 # Hi, I'm Abubakar Shahid
 
-### AI Engineer and Full Stack Developer
+### AI Engineer, Automation Builder, and Full-Stack Developer
 
-I build end-to-end AI systems, data products, and full-stack applications. My work sits at the intersection of machine learning, applied research, and production-oriented software engineering.
+I build practical AI systems, business automation workflows, data products, and production-style software projects. My portfolio focuses on work that connects machine learning with usable applications, real workflows, and strong engineering structure.
 
-## What I Work On
+## Focus Areas
 
-- machine learning and deep learning
-- OCR and document understanding
-- data engineering and analytics pipelines
-- NLP and prompt engineering
-- FastAPI and React full-stack applications
-- forecasting, recommendation, and computer-vision projects
+- applied AI and machine learning
+- OCR, document understanding, and automation
+- MLOps and production-style ML systems
+- full-stack development with FastAPI and React
+- analytics, forecasting, and data engineering
+- NLP, prompt engineering, and workflow orchestration
 
 ## Tech Stack
 
@@ -27,7 +27,7 @@ I build end-to-end AI systems, data products, and full-stack applications. My wo
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 
 ### AI and Data
 
@@ -35,29 +35,42 @@ I build end-to-end AI systems, data products, and full-stack applications. My wo
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-
-### DevOps
-
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## Featured Projects
+## Best Projects
+
+### [ieee-fraud-detection-mlops-platform](https://github.com/abubakarshahid16/ieee-fraud-detection-mlops-platform)
+
+Production-style fraud detection MLOps platform with Kubeflow, Kubernetes, Jenkins CI/CD, Prometheus, Grafana, drift monitoring, and SHAP explainability.
 
 ### [modern-fastapi-app](https://github.com/abubakarshahid16/modern-fastapi-app)
 
-Production-oriented FastAPI and React full-stack template with Docker, authentication, and polished project structure.
+Modern full-stack template with FastAPI, React/Vite, Docker, authentication, and CI/CD. Strong portfolio example for backend and frontend engineering.
+
+### [aga-selective-synthetic-augmentation-cub200](https://github.com/abubakarshahid16/aga-selective-synthetic-augmentation-cub200)
+
+Research-style computer vision project on selective synthetic augmentation for fine-grained bird classification, with paper, proofs, metrics, and qualitative analysis.
+
+### [n8n-invoice-automation-system](https://github.com/abubakarshahid16/n8n-invoice-automation-system)
+
+AI-assisted invoice automation workflow built with n8n, Google Sheets, Bkper, and AppSheet for document intake, extraction, bookkeeping support, and review operations.
 
 ### [invoice-management-system](https://github.com/abubakarshahid16/invoice-management-system)
 
-Python-based invoice workflow project with restored frontend demo, PDF export support, and business-application structure.
+Business application for invoice processing with restored frontend demo, PDF workflow support, and portfolio-ready UI proof.
 
 ### [walmart-real-time-data-warehouse](https://github.com/abubakarshahid16/walmart-real-time-data-warehouse)
 
-Real-time ETL and analytics warehouse project with hybrid joins, OLAP-style analysis, and dashboard reporting.
+Real-time ETL and analytics warehouse project with optimized joins, OLAP-style reporting, and data engineering workflow structure.
 
-### [dyslexai-](https://github.com/abubakarshahid16/dyslexai-)
+## More Project Areas
 
-Local-first OCR and adaptive learning platform for dyslexic students, combining document understanding with personalized exercises.
+- dyslexia support and OCR workflows
+- NLP ticket classification
+- forecasting and time-series modeling
+- frontend interface clones and dashboard prototypes
+- prompt engineering evaluation
+- computer vision experiments
 
 ## GitHub Stats
 
