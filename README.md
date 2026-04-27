@@ -37,15 +37,19 @@ I build practical AI systems, business automation workflows, data products, and 
 ![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
-## Best Projects
+## Featured Projects
 
 ### [ieee-fraud-detection-mlops-platform](https://github.com/abubakarshahid16/ieee-fraud-detection-mlops-platform)
 
 Production-style fraud detection MLOps platform with Kubeflow, Kubernetes, Jenkins CI/CD, Prometheus, Grafana, drift monitoring, and SHAP explainability.
 
+Live case study: <https://abubakarshahid16.github.io/ieee-fraud-detection-mlops-platform/>
+
 ### [modern-fastapi-app](https://github.com/abubakarshahid16/modern-fastapi-app)
 
 Modern full-stack template with FastAPI, React/Vite, Docker, authentication, and CI/CD. Strong portfolio example for backend and frontend engineering.
+
+Live showcase: <https://abubakarshahid16.github.io/modern-fastapi-app/>
 
 ### [aga-selective-synthetic-augmentation-cub200](https://github.com/abubakarshahid16/aga-selective-synthetic-augmentation-cub200)
 
@@ -55,6 +59,8 @@ Research-style computer vision project on selective synthetic augmentation for f
 
 AI-assisted invoice automation workflow built with n8n, Google Sheets, Bkper, and AppSheet for document intake, extraction, bookkeeping support, and review operations.
 
+Live case study: <https://abubakarshahid16.github.io/n8n-invoice-automation-system/>
+
 ### [invoice-management-system](https://github.com/abubakarshahid16/invoice-management-system)
 
 Business application for invoice processing with restored frontend demo, PDF workflow support, and portfolio-ready UI proof.
@@ -62,6 +68,14 @@ Business application for invoice processing with restored frontend demo, PDF wor
 ### [walmart-real-time-data-warehouse](https://github.com/abubakarshahid16/walmart-real-time-data-warehouse)
 
 Real-time ETL and analytics warehouse project with optimized joins, OLAP-style reporting, and data engineering workflow structure.
+
+## Additional Strong Projects
+
+- [HomeHarvest](https://github.com/abubakarshahid16/HomeHarvest): Python library for collecting and structuring real-estate listing data.
+- [dyslexai](https://github.com/abubakarshahid16/dyslexai): OCR and adaptive-learning platform for dyslexic students.
+- [customer-ticket-classification](https://github.com/abubakarshahid16/customer-ticket-classification): NLP workflow for customer support ticket classification.
+- [Electric-Load-Forecasting](https://github.com/abubakarshahid16/Electric-Load-Forecasting): energy-load forecasting and analytics with a Flask-based interface.
+- [Prompt-Optimization](https://github.com/abubakarshahid16/Prompt-Optimization): LLM prompt optimization and evaluation under a shared token budget.
 
 ## More Project Areas
 
@@ -71,11 +85,6 @@ Real-time ETL and analytics warehouse project with optimized joins, OLAP-style r
 - frontend interface clones and dashboard prototypes
 - prompt engineering evaluation
 - computer vision experiments
-
-## GitHub Stats
-
-| ![Abubakar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abubakarshahid16&show_icons=true&theme=radical) | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abubakarshahid16&layout=compact&theme=radical) |
-| :---: | :---: |
 
 ## Connect With Me
 
