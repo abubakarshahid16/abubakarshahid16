@@ -2,6 +2,10 @@
 
 ### AI Engineer, Automation Builder, and Full-Stack Developer
 
+**Abubakar Shahid is an AI Engineer** (LLM Engineer / Generative AI Engineer) based in Islamabad, Pakistan. I build production RAG assistants, multi-agent systems and real-time voice AI agents for US and UK clients, and I'm open to AI Engineer roles in Saudi Arabia, UAE, Qatar and remote.
+
+[LinkedIn](https://www.linkedin.com/in/abubakarshahid16) · [Portfolio](https://abubakar-ai-six.vercel.app)
+
 I build practical AI systems, business automation workflows, data products, and production-style software projects. My portfolio focuses on work that connects machine learning with usable applications, real workflows, and strong engineering structure.
 
 ## Focus Areas
